@@ -1,0 +1,165 @@
+{
+  "title": "Mạng lưới địa điểm minh họa tại Hà Nội",
+  "note": "Đồ thị mô phỏng phục vụ học thuật, không phải dữ liệu đường phố/GPS hoặc chỉ đường giao thông thời gian thực.",
+  "nodes": [
+    {
+      "id": "ho_guom",
+      "name": "Hồ Hoàn Kiếm",
+      "lat": 21.0285,
+      "lon": 105.8542,
+      "traffic_light": false
+    },
+    {
+      "id": "nha_hat_lon",
+      "name": "Nhà hát Lớn",
+      "lat": 21.0242,
+      "lon": 105.8577,
+      "traffic_light": true
+    },
+    {
+      "id": "van_mieu",
+      "name": "Văn Miếu",
+      "lat": 21.027,
+      "lon": 105.8355,
+      "traffic_light": true
+    },
+    {
+      "id": "ho_tay",
+      "name": "Hồ Tây",
+      "lat": 21.047,
+      "lon": 105.82,
+      "traffic_light": false
+    },
+    {
+      "id": "lang_bac",
+      "name": "Lăng Chủ tịch Hồ Chí Minh",
+      "lat": 21.0368,
+      "lon": 105.8347,
+      "traffic_light": true
+    },
+    {
+      "id": "cua_bac",
+      "name": "Cửa Bắc",
+      "lat": 21.0405,
+      "lon": 105.8415,
+      "traffic_light": true
+    },
+    {
+      "id": "long_bien",
+      "name": "Cầu Long Biên",
+      "lat": 21.0436,
+      "lon": 105.8585,
+      "traffic_light": false
+    },
+    {
+      "id": "vinhomes",
+      "name": "Khu vực Times City",
+      "lat": 20.997,
+      "lon": 105.862,
+      "traffic_light": true
+    },
+    {
+      "id": "bach_mai",
+      "name": "Bệnh viện Bạch Mai",
+      "lat": 21.001,
+      "lon": 105.839,
+      "traffic_light": true
+    },
+    {
+      "id": "giap_bat",
+      "name": "Bến xe Giáp Bát",
+      "lat": 20.982,
+      "lon": 105.841,
+      "traffic_light": true
+    },
+    {
+      "id": "my_dinh",
+      "name": "Sân vận động Mỹ Đình",
+      "lat": 21.02,
+      "lon": 105.765,
+      "traffic_light": true
+    }
+  ],
+  "edges": [
+    {
+      "from": "ho_guom",
+      "to": "nha_hat_lon",
+      "traffic_light": false
+    },
+    {
+      "from": "ho_guom",
+      "to": "van_mieu",
+      "traffic_light": true
+    },
+    {
+      "from": "ho_guom",
+      "to": "long_bien",
+      "traffic_light": true
+    },
+    {
+      "from": "ho_guom",
+      "to": "cua_bac",
+      "traffic_light": false
+    },
+    {
+      "from": "nha_hat_lon",
+      "to": "vinhomes",
+      "traffic_light": true
+    },
+    {
+      "from": "nha_hat_lon",
+      "to": "bach_mai",
+      "traffic_light": true
+    },
+    {
+      "from": "van_mieu",
+      "to": "lang_bac",
+      "traffic_light": false
+    },
+    {
+      "from": "van_mieu",
+      "to": "bach_mai",
+      "traffic_light": true
+    },
+    {
+      "from": "lang_bac",
+      "to": "cua_bac",
+      "traffic_light": true
+    },
+    {
+      "from": "lang_bac",
+      "to": "my_dinh",
+      "traffic_light": false
+    },
+    {
+      "from": "cua_bac",
+      "to": "ho_tay",
+      "traffic_light": true
+    },
+    {
+      "from": "cua_bac",
+      "to": "long_bien",
+      "traffic_light": true
+    },
+    {
+      "from": "bach_mai",
+      "to": "giap_bat",
+      "traffic_light": false
+    },
+    {
+      "from": "bach_mai",
+      "to": "vinhomes",
+      "traffic_light": true
+    },
+    {
+      "from": "giap_bat",
+      "to": "vinhomes",
+      "traffic_light": true
+    },
+    {
+      "from": "my_dinh",
+      "to": "ho_tay",
+      "traffic_light": false
+    }
+  ]
+}
